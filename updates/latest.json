@@ -1,1 +1,6 @@
-{"version":"0.0.0"}
+{
+  "version": "1.7.1",
+  "sha256": "1af4d72969ee9b0447de8e6bd4a1a9ade6dcecdbd28162492e0a8096dbf250d4",
+  "size": 84015,
+  "notes": "Online auto-update is on"
+}
