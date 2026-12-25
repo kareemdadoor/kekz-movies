@@ -1,6 +1,6 @@
 {
-  "version": "1.7.7",
-  "sha256": "840d4d661f421e9809d64e4b0f2d2ebc44903ebe7fbcc15084c3b4b52677056f",
-  "size": 85861,
-  "notes": "Online auto-update"
+  "version": "1.7.8",
+  "sha256": "2b0ded0e019c8c37d9eeda511865c12d126c1f4b132b54db644a2eb2707bca15",
+  "size": 86888,
+  "notes": "Smooth fullscreen player, no scrollbar"
 }
