@@ -1,6 +1,6 @@
 {
-  "version": "1.7.3",
-  "sha256": "4f9f8414ceafbe901d39e97137545710fb69ca94775c60620941dce95dfddb92",
-  "size": 84232,
-  "notes": "Online auto-update fix"
+  "version": "1.7.5",
+  "sha256": "8c3acfee6f3fc013f18ab12c2a8a0dd146c252a39171bcf65f8a33c5fbf42f3f",
+  "size": 85859,
+  "notes": "Online auto-update"
 }
