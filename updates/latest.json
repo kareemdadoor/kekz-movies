@@ -1,6 +1,6 @@
 {
-  "version": "1.7.8",
-  "sha256": "2b0ded0e019c8c37d9eeda511865c12d126c1f4b132b54db644a2eb2707bca15",
-  "size": 86888,
-  "notes": "Smooth fullscreen player, no scrollbar"
+  "version": "1.7.9",
+  "sha256": "d4a7ed2648173abe3065df69e1e49148b59833b24b504e20de2ea8ecebfe3e90",
+  "size": 93364,
+  "notes": "Modern VLC-style player, full-width video"
 }
