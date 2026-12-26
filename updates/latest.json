@@ -1,6 +1,6 @@
 {
-  "version": "1.7.11",
-  "sha256": "7ec8450839e6697464c07b5ea8c4b8b84e31f5e4db3ef580f44b4dcc92a1c0b6",
-  "size": 96101,
-  "notes": "Progress bar, auto Arabic subs, remember volume/speed"
+  "version": "1.7.12",
+  "sha256": "9f5790e28a7009971ef84b8ab3d06fa27f144c05fdac478583bf588031e471f9",
+  "size": 96675,
+  "notes": "Auto subs only when movie has none"
 }
